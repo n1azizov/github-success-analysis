@@ -53,7 +53,15 @@ Main steps:
 
 The final research paper is available as:
 
-- [`paper.pdf`](paper.pdf)
+- [paper.pdf](paper.pdf)
+
+## Citation
+
+If you use or reference this work, please cite:
+
+> Azizov, N. (2026). *What Drives GitHub Repository Success? A Data-Driven Analysis of Open-Source Projects*. ResearchGate Preprint. https://doi.org/10.13140/RG.2.2.27040.75524
+
+DOI: https://doi.org/10.13140/RG.2.2.27040.75524
 
 ## Repository Structure
 
